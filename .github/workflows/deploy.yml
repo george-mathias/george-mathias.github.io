@@ -28,8 +28,10 @@ jobs:
           build_pdf: true
           css_file: estilo.css
 
-      - name: Renomear cv.html para index.html
-        run: mv dist/cv.html dist/index.html
+      - name: Corrigir permissões e renomear para index.html
+        run: |
+          sudo chown -R $USER:$USER dist
+          mv dist/cv.html dist/index.html
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
