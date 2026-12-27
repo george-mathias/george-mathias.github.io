@@ -1,11 +1,11 @@
 ---
-nome: Seu Lunga
+nome: George Mathias
 cargo: Sr QA Automation Engineer
 local: Lisboa
 email: seulunga@gmail.com
-telefone: +351 912 345 678
-linkedin: linkedin.com
-linkedin_url: https://linkedin.com
+telefone: 
+linkedin: linkedin.com/mathiasgeorge
+linkedin_url: https://www.linkedin.com/in/mathiasgeorge/
 ---
 
 ## Perfil Profissional

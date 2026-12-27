@@ -15,7 +15,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "both": "node gerar-html.js && node gerar-pdf.js"
   },
   "devDependencies": {
     "gray-matter": "^4.0.3",

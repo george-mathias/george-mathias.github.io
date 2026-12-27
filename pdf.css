@@ -1,51 +1,59 @@
 body {
-    font-family: "Calibri", Arial, sans-serif;
-    font-size: 9.5pt;
-    line-height: 1.32;
-    color: #000;
+  font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.18;
+  color: #000000;
+  background-color: #ffffff;
 }
 
 h1 {
-    font-size: 20pt;
-    margin: 0;
+  font-size: 18pt;
+  margin: 0 0 1px 0;
+  line-height: 1.1;
 }
 
 /* headline */
 h3 {
-    font-size: 12pt;
-    margin: 0 0 3px 0;
+  font-size: 11pt;
+  margin: 0 0 2px 0;
+  line-height: 1.15;
 }
 
-/* tópicos */
-h2 { 
-    font-size: 11pt; 
-    border-bottom: 1.2px solid #000;
-    padding-bottom: 1px;
-    margin: 10px 0 5px 0;
+/* tópicos (Perfil Profissional, Habilidades, Experiência) */
+h2 {
+  font-size: 11pt;
+  font-weight: 700;
+  border-bottom: 1.2px solid #000000;
+  padding-bottom: 1px;
+  margin: 10px 0 4px 0;
+  line-height: 1.15;
 }
 
+/* Linha do cargo / empresa e data */
 .linha {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 7px;
+  margin-bottom: 1px;
 }
 
 p {
-    margin: 0 0 6px 0;
-    text-align: justify;
+  margin: 0 0 4px 0;
+  text-align: justify;
 }
 
 ul {
-    margin: 2px 0 8px 0; /* espaçamento entre linhas das experiências*/
-    padding-left: 16px; /* margem do bullet point */
+  margin: 0 0 4px 0;
+  padding-left: 16px;
 }
 
 li {
-    margin-bottom: 1.5px;
-    text-align: justify;
+  margin-bottom: 1px;
+  text-align: justify;
 }
 
 a {
-    color: #000;
-    text-decoration: none;
+  color: #000000;
+  text-decoration: none;
 }
