@@ -1,4 +1,4 @@
-name: Publicar CV (GitHub Pages + PDF)
+name: Publicar CV no GitHub Pages
 
 on:
   push:
@@ -10,37 +10,23 @@ permissions:
   id-token: write
 
 jobs:
-  build-and-deploy:
+  deploy:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout do código
+      - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Converter Markdown em HTML e PDF
-        uses: baileyjm02/markdown-to-pdf@v1
-        with:
-          input_path: cv.md
-          output_dir: dist
-          build_html: true
-          build_pdf: true
-          css_file: estilo.css
-
-      - name: Corrigir permissões e renomear para index.html
-        run: |
-          sudo chown -R $USER:$USER dist
-          mv dist/cv.html dist/index.html
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload dos artefatos do Pages
+      - name: Upload do site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: exported
 
-      - name: Deploy no GitHub Pages
+      - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4

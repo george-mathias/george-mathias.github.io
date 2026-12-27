@@ -1,0 +1,51 @@
+body {
+    font-family: "Calibri", Arial, sans-serif;
+    font-size: 9.5pt;
+    line-height: 1.32;
+    color: #000;
+}
+
+h1 {
+    font-size: 20pt;
+    margin: 0;
+}
+
+/* headline */
+h3 {
+    font-size: 12pt;
+    margin: 0 0 3px 0;
+}
+
+/* tópicos */
+h2 { 
+    font-size: 11pt; 
+    border-bottom: 1.2px solid #000;
+    padding-bottom: 1px;
+    margin: 10px 0 5px 0;
+}
+
+.linha {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+p {
+    margin: 0 0 6px 0;
+    text-align: justify;
+}
+
+ul {
+    margin: 2px 0 8px 0; /* espaçamento entre linhas das experiências*/
+    padding-left: 16px; /* margem do bullet point */
+}
+
+li {
+    margin-bottom: 1.5px;
+    text-align: justify;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+}
